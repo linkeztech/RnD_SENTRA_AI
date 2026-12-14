@@ -1,0 +1,71 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache*/
+.uv-test-cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Generated datasets, model runs, indexes, and results
+/data/
+/db/
+/corpus/
+/models/
+/runs/
+/checkpoints/
+/logs/
+/reports/
+/results/
+/tmp/
+# Transfer bundles contain generated data. Keep the latest Step 8 code visible.
+/transfer/*
+!/transfer/phi4_dataset_quality_20261203/
+/transfer/phi4_dataset_quality_20261203/*
+!/transfer/phi4_dataset_quality_20261203/scripts/
+/generation/
+/eval/
+/evaluation/reports/
+/evaluation/batch/
+/evaluation/inputs/
+# Excludes only the duplicate folder inside this workspace, not this workspace itself.
+# C:/Users/DELL/Desktop/sentra-Zip/scripts/ remains eligible for Git.
+/sentra-Zip/
+*.sqlite3
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.tar.gz
+*.zip
+
+# Loose evaluation and training data at the workspace root
+/answers*.json
+/answers*.jsonl
+/candidate*.json
+/candidates*.json
+/eval-*.json
+/eval-*.jsonl
+/train*.json
+/train*.jsonl
+/duplicate_answer_review.csv
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
